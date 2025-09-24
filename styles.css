@@ -1,0 +1,29 @@
+h1 {
+	text-align: center;
+	color: #E77FC7;
+}
+
+body {
+	background-color:#47DD59;
+	font-family: "arial", sans-serif;
+}
+  
+h3 {
+	text-align: center;
+}
+
+div {
+	display: flex;
+	background-color: #FF7C80;
+	width: 1000px;
+	margin: 0 auto;
+	padding: 20px
+	border-radius: 15px;
+	width: 800px;
+}		 
+  button {
+	 display: block;
+	 margin: 20px auto;
+	 padding: 20px;
+	 border-radius: 35px;
+}	
